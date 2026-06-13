@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bosh Sahifa</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg, #0f172a, #1e293b, #0ea5e9);
+    color:white;
+    overflow:hidden;
+}
+
+/* markaziy blok */
+.box{
+    text-align:center;
+    animation:fade 1.5s ease;
+}
+
+h1{
+    font-size:70px;
+    letter-spacing:3px;
+    text-shadow:0 0 25px rgba(14,165,233,0.8);
+}
+
+p{
+    margin-top:15px;
+    font-size:22px;
+    color:#cbd5e1;
+}
+
+/* tugma */
+a.button{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 40px;
+    background:#0ea5e9;
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    border-radius:50px;
+    box-shadow:0 0 20px rgba(14,165,233,0.6);
+    transition:0.3s;
+}
+
+a.button:hover{
+    transform:scale(1.1);
+    background:#0284c7;
+}
+
+/* animatsiya */
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* orqa effekt */
+.circle{
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:rgba(255,255,255,0.05);
+    border-radius:50%;
+    top:10%;
+    left:10%;
+    filter:blur(1px);
+}
+
+.circle2{
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:rgba(255,255,255,0.04);
+    border-radius:50%;
+    bottom:10%;
+    right:10%;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle2"></div>
+
+<div class="box">
+    <h1>ASOSIY SAHIFAGA XUSH KELIBSIZ</h1>
+    <p>Eng yaxshi taomlar va zamonaviy dizayn bir joyda</p>
+
+    <a class="button" href="taom">Kirish</a>
+    <a class="button" href="contact">Contact_us</a>
+    <a class="button" href="ariza">Ariza to'ldirish</a>
+    <div class="box text-center">
+    <a href="{% url 'hom' %}" class="btn btn-info btn-lg mt-3">
+        Mashinalar sahifasiga o'tish
+    </a>
+</div>
+</div>
+
+</body>
+</html>

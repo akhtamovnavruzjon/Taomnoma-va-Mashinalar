@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Taomlar</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container py-4">
+
+    <h2 class="text-center mb-4">🍽 Barcha taomlar</h2>
+
+    <div class="row g-4">
+
+        {% for taom in taoms %}
+        <div class="col-md-4 col-sm-6">
+
+            <div class="card shadow-sm h-100">
+
+                <img src="{{ taom.url }}" class="card-img-top" style="height:200px; object-fit:cover;">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">{{ taom.name }}</h5>
+
+                    <p class="text-success fw-bold">
+                        {{ taom.price }} so‘m
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+        {% endfor %}
+
+    </div>
+
+</div>
+
+</body>
+</html>

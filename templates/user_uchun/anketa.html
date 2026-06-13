@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Tech Conf 2026 - Spikerlarni Ro'yxatga olish</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f4f7f6; }
+        .form-section { border-bottom: 2px solid #e9ecef; padding-bottom: 20px; margin-bottom: 25px; }
+        .form-section-title { color: #0d6efd; margin-bottom: 15px; }
+        .card { border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card p-5">
+                <div class="card-body">
+                    <div class="text-center mb-5">
+                        <h1 class="card-title h2">Global Tech Conf 2026: Ma'ruzachilar Ariza Shakli</h1>
+                        <p class="card-subtitle text-muted lead">Sizning g'oyalaringiz dunyoni o'zgartira oladi. Bizga qo'shiling!</p>
+                    </div>
+
+                    <form method="POST" enctype="multipart/form-data">
+                        {% csrf_token %}
+
+                        <div class="form-section">
+                            <h4 class="form-section-title">1. Shaxsiy va Aloqa Ma'lumotlari</h4>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">Ismingiz</label>
+                                    <input type="text" class="form-control" name="ism" id="firstName" placeholder="Masalan: Ali" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Familiyangiz</label>
+                                    <input type="text" class="form-control" name="familya" id="lastName" placeholder="Masalan: Valiyev" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email Manzilingiz</label>
+                                    <input type="email" class="form-control" name="email" id="email" placeholder="example@company.com" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Telefon Raqamingiz</label>
+                                    <input type="tel" class="form-control" name="telefon" id="phone" placeholder="+998 90 123 45 67" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="company" class="form-label">Kompaniya / Tashkilot</label>
+                                    <input type="text" class="form-control" name="kompaniya" id="company" placeholder="Masalan: EPAM Systems">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="jobTitle" class="form-label">Lavozimingiz</label>
+                                    <input type="text" class="form-control" name="lavozim" id="jobTitle" placeholder="Masalan: Senior Python Developer">
+                                </div>
+                                <div class="col-12">
+                                    <label for="bio" class="form-label">Qisqacha Tarjimai Hol (Bio)</label>
+                                    <textarea class="form-control" name="bio" id="bio" rows="4" placeholder="O'zingiz va yutuqlaringiz haqida qisqacha..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <label for="profile_pic" class="form-label">Profil Rasmingiz (Nufuzli)</label>
+                                    <input class="form-control" type="file" name="image" id="profile_pic" accept="image/*" required>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="form-section">
+                            <h4 class="form-section-title">2. Ma'ruza va Taqdimot Tafsilotlari</h4>
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <label for="talkTitle" class="form-label">Ma'ruza Mavzusi (Sarlavha)</label>
+                                    <input type="text" class="form-control" name="mavzusi" id="talkTitle" placeholder="Mavzuningizning jozibali sarlavhasi" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="talkCategory" class="form-label">Asosiy Kategoriya</label>
+                                    <select class="form-select" name="kategoriya" id="talkCategory" required>
+                                        <option value="" selected disabled>Tanlang...</option>
+                                        <option value="ai_ml">Sun'iy Intellekt va ML</option>
+                                        <option value="backend">Backend (Python, Django)</option>
+                                        <option value="frontend">Zamonaviy Frontend</option>
+                                        <option value="devops">DevOps va Docker</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="talkLevel" class="form-label">Tinglovchilar Darajasi</label>
+                                    <select class="form-select" name="tinglovchi_darajasi" id="talkLevel" required>
+                                        <option value="" selected disabled>Tanlang...</option>
+                                        <option value="beginner">Boshlang'ich</option>
+                                        <option value="intermediate">O'rta</option>
+                                        <option value="advanced">Yuqori / Ekspert</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="talkAbstract" class="form-label">Ma'ruza Tezis-Annotatsiyasi</label>
+                                    <textarea class="form-control" name="annotatsiya" id="talkAbstract" rows="6" placeholder="Ma'ruzangizning mazmuni haqida batafsil..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <label for="pitchDeck" class="form-label">Taqdimot Slaydlari (PDF)</label>
+                                    <input class="form-control" type="file" name="file" id="pitchDeck" accept=".pdf">
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="form-section">
+                            <h4 class="form-section-title">3. Texnik Talablar va Format</h4>
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <label class="form-label">Sizga sahna uchun qanday uskunalar kerak?</label>
+                                    <div class="row ms-1">
+                                        <div class="form-check col-md-4">
+                                            <input class="form-check-input" type="checkbox" name="uskunalar" id="micHeadset" value="headset_mic">
+                                            <label class="form-check-label" for="micHeadset">Bosh mikrofoni</label>
+                                        </div>
+                                        <div class="form-check col-md-4">
+                                            <input class="form-check-input" type="checkbox" name="uskunalar" id="micHand" value="hand_mic">
+                                            <label class="form-check-label" for="micHand">Qo'l mikrofoni</label>
+                                        </div>
+                                        <div class="form-check col-md-4">
+                                            <input class="form-check-input" type="checkbox" name="uskunalar" id="projector" value="4k_projector">
+                                            <label class="form-check-label" for="projector">4K Proyektor</label>
+                                        </div>
+                                        <div class="form-check col-md-4">
+                                            <input class="form-check-input" type="checkbox" name="uskunalar" id="whiteboard" value="whiteboard">
+                                            <label class="form-check-label" for="whiteboard">Doska va marker</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label">Ishtirok etish formatini tanlang</label>
+                                    <div class="row ms-1">
+                                        <div class="form-check col-md-6">
+                                            <input class="form-check-input" type="radio" name="format" id="participationOff" value="offline" required>
+                                            <label class="form-check-label" for="participationOff">Oflayn (Sahna)</label>
+                                        </div>
+                                        <div class="form-check col-md-6">
+                                            <input class="form-check-input" type="radio" name="format" id="participationOn" value="online" required>
+                                            <label class="form-check-label" for="participationOn">Onlayn (Masofaviy)</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section border-0 mt-4 mb-2">
+                            <div class="form-check col-12">
+                                <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                <label class="form-check-label text-muted" for="agreeTerms">
+                                    Men barcha shartlarga rozilik beraman.
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2 col-md-6 mx-auto mt-5">
+                            <button class="btn btn-primary btn-lg" type="submit">
+                                Spiker Sifatida Ariza Topshirish
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bundle.min.js"></script>
+</body>
+</html>

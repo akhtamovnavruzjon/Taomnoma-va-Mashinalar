@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Avtomobillar Katalogi</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #f0f0f0; font-family: Arial; }
+
+        header {
+            background: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .kartalar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
+            justify-content: center;
+        }
+
+        .karta {
+            background: white;
+            border-radius: 12px;
+            width: 220px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+
+        .karta:hover {
+            transform: translateY(-5px);
+        }
+
+        .karta img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .karta-matn {
+            padding: 14px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e6f1fb;
+            color: #185fa5;
+            font-size: 11px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            margin-bottom: 6px;
+        }
+
+        .karta-matn h3 {
+            color: #1a1a2e;
+            font-size: 17px;
+            margin-bottom: 4px;
+        }
+
+        .rusm {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .narx {
+            color: #0f6e56;
+            font-weight: bold;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<header>Avtomobillar Katalogi</header>
+
+<div class="kartalar">
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=400" alt="BMW M3">
+        <div class="karta-matn">
+            <span class="badge">Nemis</span>
+            <h3>BMW M3</h3>
+            <p class="rusm">Sport sedan · 2023</p>
+            <span class="narx">$72 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?w=400" alt="Mercedes C300">
+        <div class="karta-matn">
+            <span class="badge">Nemis</span>
+            <h3>Mercedes C300</h3>
+            <p class="rusm">Lyuks sedan · 2023</p>
+            <span class="narx">$54 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=400" alt="Porsche 911">
+        <div class="karta-matn">
+            <span class="badge">Nemis</span>
+            <h3>Porsche 911</h3>
+            <p class="rusm">Sport kupe · 2023</p>
+            <span class="narx">$115 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=400" alt="Tesla Model 3">
+        <div class="karta-matn">
+            <span class="badge">Amerika</span>
+            <h3>Tesla Model 3</h3>
+            <p class="rusm">Elektr sedan · 2023</p>
+            <span class="narx">$43 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=400" alt="Land Cruiser">
+        <div class="karta-matn">
+            <span class="badge">Yapon</span>
+            <h3>Land Cruiser 300</h3>
+            <p class="rusm">SUV · 2023</p>
+            <span class="narx">$85 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400" alt="Lamborghini Urus">
+        <div class="karta-matn">
+            <span class="badge">Italyan</span>
+            <h3>Lamborghini Urus</h3>
+            <p class="rusm">Sport SUV · 2023</p>
+            <span class="narx">$230 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=400" alt="Chevrolet Camaro">
+        <div class="karta-matn">
+            <span class="badge">Amerika</span>
+            <h3>Chevrolet Camaro</h3>
+            <p class="rusm">Maskal kupe · 2023</p>
+            <span class="narx">$38 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=400" alt="Audi Q8">
+        <div class="karta-matn">
+            <span class="badge">Nemis</span>
+            <h3>Audi Q8</h3>
+            <p class="rusm">Lyuks SUV · 2023</p>
+            <span class="narx">$92 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400" alt="Range Rover">
+        <div class="karta-matn">
+            <span class="badge">Ingliz</span>
+            <h3>Range Rover Sport</h3>
+            <p class="rusm">Lyuks SUV · 2023</p>
+            <span class="narx">$108 000</span>
+        </div>
+    </div>
+
+    <div class="karta">
+        <img src="https://images.unsplash.com/photo-1568844293986-8d0400bd4745?w=400" alt="Ferrari 488">
+        <div class="karta-matn">
+            <span class="badge">Italyan</span>
+            <h3>Ferrari 488 GTB</h3>
+            <p class="rusm">Supersport · 2023</p>
+            <span class="narx">$280 000</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
